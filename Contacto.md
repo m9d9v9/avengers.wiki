@@ -2,4 +2,4 @@
 
 Volver a [home](Home)
 
-Pasos de [instalacion](instalacion)
+Pasos de [instalacion](Instalaciones)
